@@ -1,0 +1,4 @@
+1. Instala Inno Setup 6 (jrsoftware.org).
+2. Descomprime esta carpeta completa.
+3. Abre instalador.iss y pulsa Build > Compile.
+4. El .exe queda en la carpeta "salida".
